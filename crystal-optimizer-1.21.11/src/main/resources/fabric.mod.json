@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "crystaloptimizer",
+  "version": "1.0.0",
+  "name": "Crystal Optimizer",
+  "license": "GPL-3.0-only",
+  "environment": "client",
+  "mixins": ["crystaloptimizer.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21" }
+}
